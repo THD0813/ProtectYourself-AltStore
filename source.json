@@ -1,0 +1,44 @@
+{
+  "name": "ProtectYourself",
+  "identifier": "com.dangtruong123.ProtectYourself.altstore",
+  "subtitle": "Self-control tools for iPhone",
+  "description": "ProtectYourself helps voluntary users block selected apps and web domains with Screen Time APIs, keep commitments, and use the Safari extension as an additional protection layer.",
+  "iconURL": "https://thd0813.github.io/ProtectYourself-AltStore/icon.png",
+  "website": "https://thd0813.github.io/ProtectYourself-AltStore/",
+  "tintColor": "#2563EB",
+  "featuredApps": [
+    "com.dangtruong123.ProtectYourself"
+  ],
+  "apps": [
+    {
+      "name": "ProtectYourself",
+      "bundleIdentifier": "com.dangtruong123.ProtectYourself",
+      "developerName": "ProtectYourself",
+      "subtitle": "Self-control and Screen Time blocking",
+      "localizedDescription": "ProtectYourself for iPhone combines a commitment dashboard, Screen Time authorization, app and web shielding, and a Safari Web Extension. On personal iPhones this is Self-Control Mode; blocking app removal requires supervised MDM.",
+      "iconURL": "https://thd0813.github.io/ProtectYourself-AltStore/icon.png",
+      "tintColor": "#2563EB",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-05-01T12:40:33Z",
+          "localizedDescription": "Initial iPhone self-control build with Screen Time app/web shielding and Safari extension container.",
+          "downloadURL": "https://thd0813.github.io/ProtectYourself-AltStore/ProtectYourself.ipa",
+          "size": 158777,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.developer.family-controls",
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {}
+      },
+      "screenshots": []
+    }
+  ],
+  "news": []
+}

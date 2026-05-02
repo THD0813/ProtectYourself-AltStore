@@ -21,12 +21,12 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "1.0.1",
-          "buildVersion": "3",
-          "date": "2026-05-01T15:48:52Z",
+          "version": "1.0.2",
+          "buildVersion": "4",
+          "date": "2026-05-02T04:09:01Z",
           "localizedDescription": "Initial iPhone self-control build with Screen Time app/web shielding and Safari extension container.",
           "downloadURL": "https://thd0813.github.io/ProtectYourself-AltStore/ProtectYourself.ipa",
-          "size": 159674,
+          "size": 170327,
           "minOSVersion": "16.0"
         }
       ],
